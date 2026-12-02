@@ -10,28 +10,28 @@
 class Devstack < Formula
   desc "Local development orchestrator for a whole stack, its worktrees and containers"
   homepage "https://github.com/nuetzliches/devstack"
-  version "0.56.0"
+  version "0.57.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/nuetzliches/devstack/releases/download/v0.56.0/devstack-aarch64-apple-darwin.tar.gz"
-      sha256 "480a29f4400155d5c79ee4b693be62b9bea61977549fd6cd1776b13b120e914c"
+      url "https://github.com/nuetzliches/devstack/releases/download/v0.57.0/devstack-aarch64-apple-darwin.tar.gz"
+      sha256 "664ff0649578f5d8193f44feca1d87bd5cb3828850aa89952a6f8fa8e379353a"
     end
     on_intel do
-      url "https://github.com/nuetzliches/devstack/releases/download/v0.56.0/devstack-x86_64-apple-darwin.tar.gz"
-      sha256 "401348125c7d55ff87a776242454a2e23a36ee69557c0140d0caa656806003b3"
+      url "https://github.com/nuetzliches/devstack/releases/download/v0.57.0/devstack-x86_64-apple-darwin.tar.gz"
+      sha256 "239f199cee8e234390537fde1a22cc2ce03f1d6c60635c2ce82e48c1a8ad8606"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nuetzliches/devstack/releases/download/v0.56.0/devstack-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "05f25ddff78cec29460b6dea81a9ef31265f6fba3c0e8a47fb0de123c0797bc3"
+      url "https://github.com/nuetzliches/devstack/releases/download/v0.57.0/devstack-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "d41c6cf6e195bb24751f319ec4cb69c7c06c57d2a23d75aa47a827e1df650fe3"
     end
     on_intel do
-      url "https://github.com/nuetzliches/devstack/releases/download/v0.56.0/devstack-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "66058bb805ab5720201d3f0d90ba62275dd445fa0ffd85110aabd31122e2e472"
+      url "https://github.com/nuetzliches/devstack/releases/download/v0.57.0/devstack-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "a25e72f5b9f3df1fc0b91ee1b239c64aa3dbce1f18187989148ed14b65f49cb7"
     end
   end
 
