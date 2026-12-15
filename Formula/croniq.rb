@@ -11,28 +11,28 @@
 class Croniq < Formula
   desc "Distributed job scheduler with cron, calendar, and runner support"
   homepage "https://github.com/nuetzliches/croniq"
-  version "0.51.1"
+  version "0.52.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/nuetzliches/croniq/releases/download/v#{version}/croniq-aarch64-apple-darwin.tar.gz"
-      sha256 "c15dc7d350e4e4b9652dd6f5053b203dc4b733e6be4aa69eec636d421d8faaa4"
+      sha256 "9610b473aa8cde5a9a8d78ac8ba23072436f67cda6d5619bd70b99c4f94a8047"
     end
     on_intel do
       url "https://github.com/nuetzliches/croniq/releases/download/v#{version}/croniq-x86_64-apple-darwin.tar.gz"
-      sha256 "718cd2f588710768033724f0b1172eaa3a34c81ad16d903204d8e5a67e019af5"
+      sha256 "4d906b20ba55e92d1e01bb4a82ddedbda60a9e9aed6740f5d1e3e0bd8315bbfc"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/nuetzliches/croniq/releases/download/v#{version}/croniq-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "6a27f100f90cec3648be357f4630c7366f536e7335a739d117981a0ab3769595"
+      sha256 "d490490548f5a4a76a35cbc224426a05df06e25f093f1ab40f9ed50843e7db48"
     end
     on_intel do
       url "https://github.com/nuetzliches/croniq/releases/download/v#{version}/croniq-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4489549ccbb7268b5584de285f6c7e1f90757e79e6e24e17bfaedb2e0caf99d8"
+      sha256 "cb48c4397957e88eb5a4a1ab07502feb340609cd33b641feb2b5e3571fe88d01"
     end
   end
 
